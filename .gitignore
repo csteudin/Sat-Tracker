@@ -1,0 +1,9 @@
+/apps/api/bin/
+*.test
+*.out
+.env
+*.pem
+*.key
+deploy/certs/
+.idea/
+.DS_Store
