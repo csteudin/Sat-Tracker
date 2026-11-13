@@ -7,7 +7,7 @@ import (
 	"time"
 )
 
-type GP struct {
+type IssValues struct {
 	ObjectName   string  `json:"OBJECT_NAME"`
 	Epoch        string  `json:"EPOCH"`
 	MeanMotion   float64 `json:"MEAN_MOTION"`
@@ -22,7 +22,7 @@ func main() {
 		os.Exit(1)
 	}
 
-	var items []GP
+	var items []IssValues
 	err = json.Unmarshal(data, &items)
 	if err != nil {
 		fmt.Fprintln(os.Stderr, "parse error: Unmarshal: ", err)
