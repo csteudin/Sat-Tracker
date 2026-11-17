@@ -22,7 +22,7 @@ async function main(): Promise<void> {
     app.textContent = `API status: ${health.status}, version: ${health.version}`;
   } catch (err) {
     const message = err instanceof Error ? err.message : String(err);
-    app.textContent = "Error: ${message}";
+    app.textContent = `Error: ${message}`;
   }
 }
 
