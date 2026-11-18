@@ -1,7 +1,7 @@
 COMPOSE = docker compose -f deploy/compose.yml
 VERSION ?= dev
 
-all: up
+all: build up
 
 build:
 	VERSION=$(VERSION) $(COMPOSE) build
