@@ -1,4 +1,4 @@
-# SaS-Tracker
+# Sat-Tracker
 
 Satellite and Space Tracker.
 
